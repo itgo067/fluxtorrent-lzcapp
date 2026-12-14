@@ -8,6 +8,11 @@ on:
     tags: ['v*']
   workflow_dispatch:
     inputs:
+      version:
+        description: '显式版本（留空则按镜像最新 semver）'
+        required: false
+        default: ''
+        type: string
       operation:
         description: 'check / build / publish-official'
         required: false
@@ -26,5 +31,6 @@ jobs:
       config: .github/lazycat-action.yml
       keep-alive: false
       operation: ${{ inputs.operation || 'auto' }}
+      version: ${{ inputs.version || '' }}
     secrets:
       LZC_API_TOKEN: ${{ secrets.LZC_API_TOKEN }}
