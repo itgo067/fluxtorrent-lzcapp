@@ -1,0 +1,38 @@
+application:
+  subdomain: fluxtorrent
+  multi_instance: false
+  routes:
+    - /=http://fluxtorrent:7001/
+  ingress:
+    - protocol: tcp
+      port: 42069
+      service: fluxtorrent
+    - protocol: udp
+      port: 42069
+      service: fluxtorrent
+
+services:
+  fluxtorrent:
+    user: root
+    # upstream: ghcr.io/itgo067/fluxtorrent:1.0.1
+    # 这行由 lazycat-github-action 按 package.yml.version 自动改写为懒猫仓镜像地址。
+    image: registry.lazycat.cloud/u34886459/mint13/fluxtorrent:1.0.1
+    environment:
+      - FT_LISTEN_HOST=0.0.0.0
+      - FT_LISTEN_PORT=7001
+      - FT_BT_PORT=42069
+      - FT_CACHE_MODE=ram
+      - FT_CACHE_SIZE_MB=1024
+      - FT_CONFIG_DIR=/config
+      - FT_CACHE_PATH=/downloads
+    binds:
+      - /lzcapp/var/fluxtorrent/config:/config
+      - /lzcapp/var/fluxtorrent/downloads:/downloads
+    healthcheck:
+      test:
+        - CMD-SHELL
+        - wget -qO- http://127.0.0.1:7001/api/health || exit 1
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 30s
