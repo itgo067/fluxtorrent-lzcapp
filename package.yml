@@ -1,14 +1,8 @@
 package: cloud.lazycat.app.fluxtorrent
-version: 1.0.1
+version: 1.0.2
 name: FluxTorrent
 description: >-
-  Turn a magnet link into a seekable HTTP stream instantly — paste a magnet/infohash and
-  play in any player (mpv, VLC, Infuse, Kodi, Stremio) without waiting for the full
-  download. Bounded RAM ring-buffer cache or disk mode, automatic private-tracker detection
-  with smart seeding to ratio/time targets, per-source rules, speed limits and a modern
-  web UI. API-compatible with TorrServer / Stremio / torrent2http, so existing clients
-  work unchanged.
-
+  Turn a magnet link into a seekable HTTP stream instantly — paste a magnet/infohash and play in any player (mpv, VLC, Infuse, Kodi, Stremio) without waiting for the full download. Bounded RAM ring-buffer cache or disk mode, automatic private-tracker detection with smart seeding to ratio/time targets, per-source rules, speed limits and a modern web UI. API-compatible with TorrServer / Stremio / torrent2http, so existing clients work unchanged.
 author: jodacame
 license: Apache-2.0
 homepage: https://github.com/jodacame/fluxtorrent
@@ -17,26 +11,16 @@ locales:
   zh:
     name: FluxTorrent
     description: >-
-      把 magnet 链接秒变可拖动进度的 HTTP 流：粘贴链接即可在任意播放器（mpv、VLC、
-      Infuse、Kodi、Stremio）中立即播放，无需等待整文件下载。有界内存环形缓存或磁盘
-      模式，自动识别 PT 种子并智能做种至目标分享率/时长，支持按来源规则、全局限速和
-      现代化中文界面。兼容 TorrServer / Stremio / torrent2http API，现有客户端零改动
-      接入。
-
+      把 magnet 链接秒变可拖动进度的 HTTP 流：粘贴链接即可在任意播放器（mpv、VLC、 Infuse、Kodi、Stremio）中立即播放，无需等待整文件下载。有界内存环形缓存或磁盘 模式，自动识别 PT 种子并智能做种至目标分享率/时长，支持按来源规则、全局限速和 现代化中文界面。兼容 TorrServer / Stremio / torrent2http API，现有客户端零改动 接入。
   en:
     name: FluxTorrent
     description: >-
-      Turn a magnet link into a seekable HTTP stream instantly — paste a magnet/infohash
-      and play in any player without waiting for the full download. Bounded RAM cache,
-      private-tracker smart seeding, per-source rules, and TorrServer/Stremio/torrent2http
-      API compatibility.
-
+      Turn a magnet link into a seekable HTTP stream instantly — paste a magnet/infohash and play in any player without waiting for the full download. Bounded RAM cache, private-tracker smart seeding, per-source rules, and TorrServer/Stremio/torrent2http API compatibility.
 permissions:
   required:
     - net.internet
   optional:
     - net.lan
-
 unsupported_platforms:
   - ios
   - android

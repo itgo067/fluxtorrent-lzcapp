@@ -10,13 +10,12 @@ application:
     - protocol: udp
       port: 42069
       service: fluxtorrent
-
 services:
   fluxtorrent:
     user: root
-    # upstream: ghcr.io/itgo067/fluxtorrent:1.0.1
+    # upstream: ghcr.io/itgo067/fluxtorrent:1.0.2
     # 这行由 lazycat-github-action 按 package.yml.version 自动改写为懒猫仓镜像地址。
-    image: registry.lazycat.cloud/u34886459/mint13/fluxtorrent:1.0.1
+    image: registry.lazycat.cloud/u34886459/itgo067/fluxtorrent:2a83b55ceb761e1e
     environment:
       - FT_LISTEN_HOST=0.0.0.0
       - FT_LISTEN_PORT=7001
