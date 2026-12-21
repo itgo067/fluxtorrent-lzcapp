@@ -13,9 +13,9 @@ application:
 services:
   fluxtorrent:
     user: root
-    # upstream: ghcr.io/itgo067/fluxtorrent:1.0.2
+    # upstream: ghcr.io/itgo067/fluxtorrent:1.0.3
     # 这行由 lazycat-github-action 按 package.yml.version 自动改写为懒猫仓镜像地址。
-    image: registry.lazycat.cloud/u34886459/itgo067/fluxtorrent:2a83b55ceb761e1e
+    image: registry.lazycat.cloud/u34886459/itgo067/fluxtorrent:dee52547bf8c43b8
     environment:
       - FT_LISTEN_HOST=0.0.0.0
       - FT_LISTEN_PORT=7001

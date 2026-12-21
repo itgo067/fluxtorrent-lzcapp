@@ -1,5 +1,5 @@
 package: cloud.lazycat.app.fluxtorrent
-version: 1.0.2
+version: 1.0.3
 name: FluxTorrent
 description: >-
   Turn a magnet link into a seekable HTTP stream instantly — paste a magnet/infohash and play in any player (mpv, VLC, Infuse, Kodi, Stremio) without waiting for the full download. Bounded RAM ring-buffer cache or disk mode, automatic private-tracker detection with smart seeding to ratio/time targets, per-source rules, speed limits and a modern web UI. API-compatible with TorrServer / Stremio / torrent2http, so existing clients work unchanged.
